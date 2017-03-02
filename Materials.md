@@ -1,4 +1,4 @@
-# Parts for v0.2
+# List of materials needed
 ## Laser-cut parts
 First, download the stable design files for v0.2 from [[Releases]].
 (COMING SOON)
