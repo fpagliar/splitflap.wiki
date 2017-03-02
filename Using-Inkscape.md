@@ -1,0 +1,1 @@
+This page is about how to use inkscape to improve the svgs
