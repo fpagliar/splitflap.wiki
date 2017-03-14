@@ -21,3 +21,4 @@
 * 12V power source
 * Shift registers
 * Cables
+* Protoboard
