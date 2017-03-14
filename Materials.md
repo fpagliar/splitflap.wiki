@@ -1,16 +1,20 @@
 # List of materials needed
 
-## For 
-
 ## For the letters
-First, download the stable design files for v0.2 from [[Releases]].
-(COMING SOON)
+* Letter stickers [Amazon] (https://www.amazon.com/gp/product/B0027601CM/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)
+* Photo ID PVC cards [Amazon] (https://www.amazon.com/gp/product/B007M413BC/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
 
-## Hardware
-(COMING SOON)
+## For the mechanism
+* M4 Hex Nuts [Amazon] (https://www.amazon.com/gp/product/B0143GL55A/ref=oh_aui_detailpage_o02_s01?ie=UTF8&psc=1)
+* M4x20mm screws [Amazon] (https://www.amazon.com/gp/product/B01D4VH6NK/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1)
+* M4x10mm screws [Amazon] (https://www.amazon.com/gp/product/B01BNIG3F8/ref=oh_aui_detailpage_o04_s01?ie=UTF8&psc=1)
+* M4x10mmx0.5mm Stainless Steel Round Flat Washer for Bolt Screw [Amazon] (https://www.amazon.com/gp/product/B015A39ZJS/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1)
 
 ## Tools
-(COMING SOON)
+* ID Card slot punch [Amazon] (https://www.amazon.com/gp/product/B009YDRRB4/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
 
-## PCB/Electronics
-(COMING SOON)
+## Electronics
+* Raspberry PI 
+* 12V 28BYJ-48 Stepper Motor + ULN2003 Stepper Motor Drive Test Module Board  [Amazon](https://www.amazon.com/gp/product/B01J507JGS/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
+* 12V power source
+* 
