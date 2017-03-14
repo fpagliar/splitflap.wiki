@@ -12,6 +12,7 @@
 
 ## Tools
 * ID Card slot punch [Amazon] (https://www.amazon.com/gp/product/B009YDRRB4/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
+* Xacto knife
 * Soldering kit
 
 ## Electronics
