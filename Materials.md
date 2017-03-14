@@ -12,9 +12,11 @@
 
 ## Tools
 * ID Card slot punch [Amazon] (https://www.amazon.com/gp/product/B009YDRRB4/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
+* Soldering kit
 
 ## Electronics
-* Raspberry PI 
+* Raspberry PI [Amazon] (https://www.amazon.com/gp/product/B01CD5VC92/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1)
 * 12V 28BYJ-48 Stepper Motor + ULN2003 Stepper Motor Drive Test Module Board  [Amazon](https://www.amazon.com/gp/product/B01J507JGS/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
 * 12V power source
-* 
+* Shift registers
+* Cables
