@@ -19,7 +19,7 @@
 ## Electronics
 * Raspberry PI 2/3 [Amazon](https://www.amazon.com/gp/product/B01CD5VC92/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1)
 * 12V 28BYJ-48 Stepper Motor + ULN2003 Stepper Motor Drive Test Module Board  [Amazon](https://www.amazon.com/gp/product/B01J507JGS/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
-* 12V power source 5W (recommended 0.5W * number of motors) [Amazon] (https://www.amazon.com/gp/product/B071Y7GL9N/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)
+* 12V power source 5W (recommended 0.5W * number of motors) [Amazon](https://www.amazon.com/gp/product/B071Y7GL9N/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)
 * Shift registers
-* Jumper Cables [Amazon] (https://www.amazon.com/gp/product/B01EV70C78/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1)
-* Breadboard [Amazon] (https://www.amazon.com/gp/product/B01EV6LJ7G/ref=oh_aui_detailpage_o06_s01?ie=UTF8&psc=1)
+* Jumper Cables [Amazon](https://www.amazon.com/gp/product/B01EV70C78/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1)
+* Breadboard [Amazon](https://www.amazon.com/gp/product/B01EV6LJ7G/ref=oh_aui_detailpage_o06_s01?ie=UTF8&psc=1)
