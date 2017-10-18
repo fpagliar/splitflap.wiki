@@ -4,8 +4,8 @@
 
 1. [[Materials]]
 1. [[Mechanism]]
-1. 1. [[The blueprints]]
-1. 1. [[Assemble laser cut parts]]
+1. 2. [[The blueprints]]
+1. 2. [[Assemble laser cut parts]]
 1. [[Letters]]
 1. 1. [[Preparing the cards]]
 1. 1. [[Cutting the flaps]]
