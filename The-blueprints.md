@@ -13,6 +13,13 @@ There you can see the blueprints. If you want to do super-simple stuff, you can 
 
 To order from Ponoko they ask you to copy and paste your design into one of the templates you download from their page, that have the size of the MDF board they are going to cut. 
 
+Once you upload the blueprints, you get an automatic quote on the price of making the pieces. That price is determined by a couple of different factors:
+1. The price of the board that is being cut. This depends on the material (we are using MDF 3.2mm) and the size (P1, P2 or P3)
+1. The time taken to cut it. This will be determined by:
+   1. The number of lines.
+   1. The angles on your shapes.
+
+This means that a board with 10 straight lines will be more expensive than one with 4, a straight line will be cheaper than a dotted line, and some shapes with a lot of turns can be pricey. For example a gear, that is basically a rounded squiggly line, will take a lot of time. In many cases when you have something like that, you can make it cheaper by reducing the amount of teeth (and thus, having less lines), or having softer edges (and avoiding excessive sharp turns that slow down the laser)
 
 ## How to order from Ponoko:
 1. Go to their site and create an account.
