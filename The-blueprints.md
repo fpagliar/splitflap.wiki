@@ -12,6 +12,16 @@ The easiest way to get the whole mechanism to work, is to just use [Ponoko](http
 
 There you can see the blueprints. If you want to do super-simple stuff, you can use it as if was paint, and copy and paste stuff around, move the boxes, resize, etc. If you are more of a pro, you will see it has some commands similar to Autocad or Catia.
 
+### I want to create my own blueprint, for X amount of letters
+
+1. Download the template from the Ponoko site with the size you are looking at (P1, P2 or P3) and open it on Inkscape
+1. On another Inkscape window, open the blueprint for one_character
+1. Drag your mouse to select all the parts in the design
+1. Copy it and then paste it on the template you downloaded from Ponoko
+1. Paste as many copies as letters you would like to have
+1. Arrange all the shapes inside the box, in order to have them in your board. (if they don't fit, use a bigger template!)
+**Please don't resize them!**
+
 ### Laser cutting dynamics
 To order from Ponoko they ask you to copy and paste your design into one of the templates you download from their page, that have the size of the MDF board they are going to cut. 
 
