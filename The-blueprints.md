@@ -25,4 +25,5 @@ To order from Ponoko they ask you to copy and paste your design into one of the 
 ### Which design should I choose?
 If you go to the [blueprints folder](https://github.com/fpagliar/splitflap/tree/master/blueprints) you can see that we have 3 files. The one called one_character has the blueprints to create the mechanism for one letter only, over a board of size P1. The other two files, are the components required to create nine letters, that are spread across two P3 boards.
 Depending on the amount of letters you want to create (and probably how much do you want to spend), you can choose one or the other.
+
 It is possible to create different blueprints in order to make an intermediate amount of letters, or even to create the same amount but cheaper. You can see details on this on the section _take a look at the blueprints_
