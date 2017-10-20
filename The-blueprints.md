@@ -1,9 +1,9 @@
 
-Easy steps:
+## Quick introduction
 
 The easiest way to get the whole mechanism to work, is to just use [Ponoko](https://www.ponoko.com) (or any other laser cutting service), send them the blueprints, get back the pieces and assemble it. Of course, this path is also quite pricey. I got a nice discount for holiday season, but it is still the big item in our bill (many times more expensive than all the other materials combined).
 
-## If you want to take a look at the blueprints (can totally skip this):
+## Taking a look at the blueprints (can totally skip this):
 
 ### The editor
 1. Download and install Inkscape from [here](https://inkscape.org/en/release/0.92.2/)
