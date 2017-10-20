@@ -5,12 +5,14 @@ The easiest way to get the whole mechanism to work, is to just use [Ponoko](http
 
 ## If you want to take a look at the blueprints (can totally skip this):
 
+### The editor
 1. Download and install Inkscape from [here](https://inkscape.org/en/release/0.92.2/)
 1. Run Inkscape and open one of the files in the blueprints folder.
 1. Go to View -> Display Mode -> Outline (if not, you are not going to see anything, it will just look like an empty file)
 
 There you can see the blueprints. If you want to do super-simple stuff, you can use it as if was paint, and copy and paste stuff around, move the boxes, resize, etc. If you are more of a pro, you will see it has some commands similar to Autocad or Catia.
 
+### Laser cutting dynamics
 To order from Ponoko they ask you to copy and paste your design into one of the templates you download from their page, that have the size of the MDF board they are going to cut. 
 
 Once you upload the blueprints, you get an automatic quote on the price of making the pieces. That price is determined by a couple of different factors:
@@ -18,8 +20,18 @@ Once you upload the blueprints, you get an automatic quote on the price of makin
 1. The time taken to cut it. This will be determined by:
    1. The number of lines.
    1. The angles on your shapes.
+1. Shipping cost (this can get quite high!)
 
-This means that a board with 10 straight lines will be more expensive than one with 4, a straight line will be cheaper than a dotted line, and some shapes with a lot of turns can be pricey. For example a gear, that is basically a rounded squiggly line, will take a lot of time. In many cases when you have something like that, you can make it cheaper by reducing the amount of teeth (and thus, having less lines), or having softer edges (and avoiding excessive sharp turns that slow down the laser)
+This means that a board with 10 straight lines will be more expensive than one with 4, a straight line will be cheaper than a dotted line, and some shapes with a lot of turns can be pricey. For example a gear, that is basically a rounded squiggly line, will take a lot of time. In many cases when you have something like that, you can make it cheaper by reducing the amount of teeth (and thus, having less lines), or having softer edges (and avoiding excessive sharp turns that slow down the laser).
+
+### Making your design cheaper
+A good technique to make designs cheaper is to reuse the lines you are cutting. In order to do this, you just get your pieces close together so that they touch and share some of the borders. With this, you will reduce the number of lines, along with your price.
+
+_I didn't do this over the blueprints, because I'm quite new in this, and didn't have enough time to focus on it._
+
+If you want to go this way, there are some guides on Ponoko on how to reduce the cost of your design, and how to share the edges.
+
+**Important: If you get two shapes and put them one next to the other, you have to make sure that you don't have duplicate lines (your design will get rejected if it has them). If you search online, there are a many posts addressing this issue.**
 
 ## How to order from Ponoko:
 1. Go to their site and create an account.
